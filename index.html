@@ -1,0 +1,199 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Pertemuan 4 - HTML & CSS</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:initial,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
+
+        *{
+            box-sizing: border-box;
+            font-family: 'Rubik', sans-serif;
+        }
+
+        body {
+            padding: 15px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container{
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1{
+            color: blue;
+            font-size: 50px;
+        }
+
+        span{
+            color: yellow;
+        }
+
+        h3{
+            color: red;
+        }
+
+        .txt-1{
+            color: green;
+        }
+
+        .test h1{
+            text-align: center;
+            font-size: 80px;
+            margin: 0 auto; 
+        }
+
+        .txt-3 {
+            text-align: center; 
+            display: block; 
+            font-size: 30px; 
+            font-weight: bold; 
+            color: blue;
+        }
+
+        h2{
+            color: red;
+        }
+
+        a{
+            text-decoration: none;
+            color: blue;
+        }
+
+        a:hover{
+            color: yellow;
+        }
+
+        p{
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 4;
+            overflow: hidden;
+            color: black;
+        }
+
+        .row{
+            margin: 0px -18px;
+            padding: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -7px;
+        }
+
+        .row > .column{
+            padding: 7px;
+        }
+
+        .column{
+            float: left;
+            width: 25%;
+            flex: 1;
+            padding: 7px;
+            box-sizing: border-box;
+        }
+
+        .row:after{
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .content{
+            background-color: rgb(255, 255, 255);
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        @media screen and (max-width:850px) {
+            .column{
+                width: 50%;
+            }
+        }
+        
+        @media screen and (max-width:400px) {
+            .column{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Course<span>Web</span></h1>
+        <h3>" WEB DEVELOPMENT,<span class="txt-1"> COURSE </span>"</h3>
+        <hr>
+        <br/>
+
+        <h2>Courses</h2>
+        <div class="rom">
+            <div class="column">
+                <div class="content">
+                    <img src="https://www.geeksforgeeks.org/wp-content/uploads/html.png" alt="" style="width: 100%;">
+                    <h3>
+                        <a href="#">HTML Tutorials</a>
+                    </h3>
+                    <p>
+                        HTML adalah singkatan dari HyperText
+                        Markup Language. HTML digunakan untuk
+                        membuat halaman website dan aplikasi
+                        web.
+                    </p>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="content">
+                    <img src="https://www.geeksforgeeks.org/wp-content/uploads/CSS.png" alt="" style="width:100%;">
+                    <h3>
+                        <a href="#">CSS Tutorials</a>
+                    </h3>
+                    <p>
+                        Cascading Style Sheets, fondly referred
+                        to as CSS, is a simply designed language
+                        intended to simplify the process of
+                        making web pages presentable. CSS allows
+                        you to apply styles to web pages.
+                    </p>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="content">
+                    <img src="https://www.geeksforgeeks.org/wp-content/uploads/php-1.png" alt="" style="width: 100%;">
+                    <h3>
+                        <a href="#">PHP Tutorials</a>
+                    </h3>
+                    <p>
+                        The term PHP is an acronym for PHP:
+                        Hypertext Preprocessor. PHP is a
+                        server-side scripting language
+                        designed specifically for web
+                        development. PHP can be easily
+                        embedded in HTML files.
+                    </p>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="content">
+                    <img src="https://www.geeksforgeeks.org/wp-content/uploads/javascript.png" alt="" style="width: 100%;">
+                    <h3>
+                        <a href="#">javascript Tutorials</a>
+                    </h3>
+                    <p>
+                        Javascript was developed by Brendan
+                        Eich in 1995. At first, it was called
+                        LiveScript but was later name to
+                        JavaScript. JavaScript is the muscle
+                        of the structure
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+
